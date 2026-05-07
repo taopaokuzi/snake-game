@@ -1,0 +1,11 @@
+# 浏览器缓存文件
+.DS_Store
+Thumbs.db
+
+# 文本编辑器
+*.swp
+*.swo
+*~
+
+# OS 临时文件
+.DS_Store
